@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Kotha ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+    background: linear-gradient(
+        135deg,
+        #25002f,
+        #79004f,
+        #d63384,
+        #3b0757
+    );
+    background-size: 400% 400%;
+    animation: bg 12s ease infinite;
+}
+
+@keyframes bg {
+    0%,100% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+}
+
+header {
+    padding: 55px 15px 25px;
+}
+
+h1 {
+    font-size: clamp(32px, 8vw, 55px);
+    color: #fff0a8;
+    text-shadow: 0 0 15px #ff69b4,
+                 0 0 30px #ff1493;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {text-shadow: 0 0 10px #ff69b4;}
+    to {text-shadow: 0 0 30px #fff, 0 0 45px #ff1493;}
+}
+
+.subtitle {
+    margin-top: 15px;
+    font-size: 19px;
+    color: #ffe1f2;
+}
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    font-size: 22px;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    z-index: 1;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.balloon {
+    position: fixed;
+    bottom: -100px;
+    font-size: 48px;
+    pointer-events: none;
+    animation: balloonUp 12s linear infinite;
+    z-index: 0;
+}
+
+@keyframes balloonUp {
+    to {transform: translateY(-120vh);}
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 92%;
+    max-width: 750px;
+    margin: 20px auto 50px;
+    padding: 28px 20px;
+    border: 1px solid rgba(255,255,255,.4);
+    border-radius: 25px;
+    background: rgba(35, 0, 40, .65);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 30px #ff69b4;
+}
+
+button {
+    border: none;
+    border-radius: 30px;
+    padding: 15px 28px;
+    margin: 20px 0;
+    font-size: 17px;
+    font-weight: bold;
+    color: #79004f;
+    background: linear-gradient(45deg, #fff0a8, #ffb6d9);
+    box-shadow: 0 0 20px #ff69b4;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(.96);
+}
+
+#message {
+    display: none;
+    text-align: center;
+    line-height: 2;
+    font-size: 16px;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+#message.show {
+    display: block;
+    animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.signature {
+    color: #ffd1e8;
+    font-size: 19px;
+    margin-top: 30px;
+}
+
+footer {
+    padding: 20px;
+    color: #ffe1f2;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div style="font-size:45px">🎂🎈💗🥹❤️‍🩹😘🎈🎂</div>
+    <h1>Happy Birthday Kotha!</h1>
+    <p class="subtitle">My Princess • My Queen • My Favourite Person</p>
+    <p style="margin-top:15px;font-size:24px">🥹❤️‍🩹👸🏻</p>
+</header>
+
+<div class="container">
+
+    <h2 style="color:#ffe5a8;font-size:28px">
+        To My Special Person 💌
+    </h2>
+
+    <p style="margin-top:15px;color:#ffd1e8">
+        I have a little surprise for you...
+    </p>
+
+    <button onclick="openMessage()">
+        Open My Heart ❤️
+    </button>
+
+    <div id="message">
+
+𝟔 𝐃𝐄𝐂𝐄𝐌𝐁𝐄𝐑 🥺❤️‍🩹
+
+𝐘𝐀𝐘𝐘𝐘! 𝐘𝐘! 𝐓𝐎𝐃𝐀𝐘 𝐈𝐒 𝐌𝐘 𝐒𝐏𝐄𝐂𝐈𝐀𝐋 𝐃𝐀𝐘! 🥹❤️
+
+𝐇𝐀𝐏𝐏𝐘 𝐁𝐈𝐑𝐓𝐇𝐃𝐀𝐘 𝐌𝐘 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒, 𝐊𝐎𝐓𝐇𝐀! 👸🏻💗
+𝐇𝐀𝐏𝐏𝐘 𝐁𝐈𝐑𝐓𝐇𝐃𝐀𝐘 𝐌𝐘 𝐐𝐔𝐄𝐄𝐍! ❤️‍🩹
+
+𝐀𝐉𝐊𝐄 𝐀𝐌𝐈 𝐎𝐍𝐄𝐊 𝐎𝐍𝐄𝐊 𝐊𝐔𝐒𝐇𝐈, 𝐊𝐀𝐑𝐎𝐍 𝐀𝐉𝐊𝐄𝐑 𝐄𝐈 𝐒𝐏𝐄𝐂𝐈𝐀𝐋 𝐃𝐈𝐍𝐄 𝐓𝐔𝐌𝐈 𝐄𝐈 𝐒𝐔𝐍𝐃𝐎𝐑 𝐏𝐑𝐈𝐓𝐇𝐈𝐁𝐈𝐓𝐄 𝐄𝐒𝐇𝐄𝐂𝐇𝐈𝐋𝐄. 🥹❤️‍🩹
+
+𝐓𝐎𝐌𝐀𝐑 𝐉𝐎𝐍𝐍𝐎𝐈 𝐀𝐉𝐊𝐄𝐑 𝐃𝐈𝐍𝐓𝐀 𝐀𝐌𝐀𝐑 𝐊𝐀𝐂𝐇𝐄 𝐄𝐓𝐎 𝐁𝐄𝐒𝐇𝐈 𝐒𝐏𝐄𝐂𝐈𝐀𝐋. 𝐀𝐌𝐈 𝐒𝐎𝐁𝐒𝐇𝐎𝐌𝐎𝐘 𝐂𝐇𝐀𝐈 𝐓𝐔𝐌𝐈 𝐇𝐀𝐒𝐈𝐊𝐔𝐒𝐇𝐈𝐓𝐄 𝐓𝐇𝐀𝐊𝐎, 𝐀𝐑 𝐀𝐌𝐀𝐃𝐄𝐑 𝐒𝐔𝐍𝐃𝐎𝐑 𝐌𝐔𝐇𝐔𝐑𝐓𝐎𝐆𝐔𝐋𝐎 𝐄𝐌𝐍𝐈 𝐓𝐇𝐀𝐊𝐔𝐊. 🥺
+
+𝐊𝐎𝐓𝐇𝐀, 𝐓𝐔𝐌𝐈 𝐉𝐀𝐍𝐎 𝐍𝐀 𝐓𝐔𝐌𝐈 𝐀𝐌𝐀𝐑 𝐉𝐎𝐍𝐍𝐎 𝐊𝐎𝐓𝐎𝐓𝐓𝐀 𝐒𝐏𝐄𝐂𝐈𝐀𝐋? 😭🫶
+
+𝐓𝐔𝐌𝐈 𝐒𝐇𝐔𝐃𝐇𝐔 𝐀𝐌𝐀𝐑 𝐏𝐑𝐈𝐍𝐂𝐄𝐒𝐒 𝐍𝐀, 𝐓𝐔𝐌𝐈 𝐀𝐌𝐀𝐑 𝐇𝐀𝐏𝐏𝐈𝐍𝐄𝐒𝐒, 𝐀𝐌𝐀𝐑 𝐒𝐌𝐈𝐋𝐄, 𝐀𝐑 𝐀𝐌𝐀𝐑 𝐒𝐇𝐎𝐁𝐂𝐇𝐄𝐘𝐄 𝐏𝐑𝐈𝐘𝐎 𝐌𝐀𝐍𝐔𝐒. ❤️
+
+𝐘𝐎𝐔 𝐀𝐑𝐄 𝐍𝐎𝐓 𝐉𝐔𝐒𝐓 𝐀 𝐏𝐀𝐑𝐓 𝐎𝐅 𝐌𝐘 𝐋𝐈𝐅𝐄, 𝐘𝐎𝐔 𝐀𝐑𝐄 𝐌𝐘 𝐖𝐇𝐎𝐋𝐄 𝐖𝐎𝐑𝐋𝐃. ❤️
+
+𝐓𝐎𝐌𝐀𝐑 𝐉𝐈𝐁𝐎𝐍𝐄𝐑 𝐏𝐑𝐎𝐓𝐓𝐄𝐊𝐓𝐀 𝐃𝐈𝐍 𝐉𝐄𝐍𝐎 𝐇𝐀𝐒𝐈, 𝐊𝐔𝐒𝐇𝐈 𝐀𝐑 𝐁𝐇𝐀𝐋𝐎𝐁𝐀𝐒𝐇𝐀𝐘 𝐁𝐇𝐎𝐑𝐀 𝐓𝐇𝐀𝐊𝐄. 💗
+
+𝐀𝐌𝐈 𝐂𝐇𝐀𝐈 𝐓𝐎𝐌𝐀𝐑 𝐒𝐇𝐎𝐁 𝐒𝐇𝐎𝐏𝐍𝐎 𝐏𝐔𝐑𝐎𝐍 𝐇𝐎𝐊, 𝐓𝐎𝐌𝐀𝐑 𝐌𝐔𝐊𝐇𝐄𝐑 𝐇𝐀𝐒𝐈𝐓𝐀 𝐉𝐄𝐍𝐎 𝐊𝐎𝐊𝐇𝐎𝐍𝐎 𝐇𝐀𝐑𝐈𝐘𝐄 𝐍𝐀 𝐉𝐀𝐘. 🥹❤️‍🩹
+
+𝐀𝐌𝐈 𝐉𝐀𝐍𝐈 𝐍𝐀 𝐓𝐎𝐌𝐀𝐊𝐄 𝐒𝐎𝐁𝐊𝐈𝐂𝐇𝐔 𝐃𝐈𝐓𝐄 𝐏𝐀𝐑𝐁𝐎 𝐊𝐈 𝐍𝐀, 𝐊𝐈𝐍𝐓𝐔 𝐓𝐎𝐌𝐀𝐊𝐄 𝐁𝐇𝐀𝐋𝐎 𝐑𝐀𝐊𝐇𝐓𝐄 𝐀𝐑 𝐓𝐎𝐌𝐀𝐑 𝐒𝐇𝐎𝐁 𝐒𝐇𝐎𝐏𝐍𝐎 𝐏𝐔𝐑𝐎𝐍 𝐊𝐎𝐑𝐓𝐄 𝐀𝐌𝐈 𝐒𝐀𝐑𝐁𝐎𝐂𝐂𝐇𝐎 𝐂𝐇𝐄𝐒𝐓𝐀 𝐊𝐎𝐑𝐁𝐎. 🥺❤️
+
+𝐓𝐎𝐌𝐀𝐑 𝐌𝐔𝐊𝐇𝐄 𝐄𝐊𝐓𝐔 𝐇𝐀𝐒𝐈 𝐅𝐎𝐓𝐀𝐍𝐎𝐑 𝐉𝐎𝐍𝐍𝐎 𝐇𝐎𝐋𝐄𝐎 𝐀𝐌𝐈 𝐒𝐀𝐃𝐇𝐘𝐎𝐌𝐎𝐓𝐎 𝐒𝐎𝐁𝐓𝐔𝐊𝐔 𝐊𝐎𝐑𝐁𝐎. 𝐊𝐀𝐑𝐎𝐍 𝐓𝐎𝐌𝐀𝐑 𝐇𝐀𝐒𝐈𝐓𝐀 𝐀𝐌𝐀𝐑 𝐊𝐀𝐂𝐇𝐄 𝐎𝐍𝐄𝐊 𝐃𝐀𝐌𝐈. 🥹💗
+
+𝐀𝐌𝐑𝐀 𝐄𝐊𝐒𝐇𝐀𝐓𝐇𝐄 𝐓𝐎𝐌𝐀𝐑 𝐒𝐎𝐁 𝐒𝐔𝐊𝐇 𝐃𝐔𝐊𝐊𝐇𝐎 𝐁𝐇𝐀𝐆 𝐊𝐎𝐑𝐄 𝐍𝐈𝐁𝐎. 𝐓𝐎𝐌𝐀𝐑 𝐇𝐀𝐒𝐈𝐓𝐄 𝐀𝐌𝐈 𝐇𝐀𝐒𝐁𝐎, 𝐀𝐑 𝐓𝐎𝐌𝐀𝐑 𝐌𝐎𝐍 𝐊𝐇𝐀𝐑𝐀𝐏𝐄 𝐓𝐎𝐌𝐀𝐑 𝐏𝐀𝐒𝐇𝐄 𝐓𝐇𝐀𝐊𝐁𝐎. ❤️‍🩹
+
+𝐉𝐈𝐁𝐎𝐍𝐄 𝐉𝐎𝐓𝐎𝐈 𝐉𝐇𝐎𝐑 𝐀𝐒𝐔𝐊 𝐍𝐀 𝐊𝐄𝐍𝐎, 𝐀𝐌𝐑𝐀 𝐉𝐄𝐍𝐎 𝐄𝐊𝐒𝐇𝐀𝐓𝐇𝐄 𝐒𝐇𝐎𝐁𝐊𝐈𝐂𝐇𝐔 𝐒𝐀𝐌𝐋𝐄 𝐍𝐈𝐓𝐄 𝐏𝐀𝐑𝐈. 𝐀𝐌𝐈 𝐂𝐇𝐀𝐈 𝐏𝐑𝐎𝐓𝐓𝐄𝐊 𝐒𝐇𝐎𝐊𝐀𝐋𝐄 𝐓𝐎𝐌𝐀𝐑 𝐇𝐀𝐒𝐈𝐌𝐔𝐊𝐇𝐓𝐀 𝐃𝐄𝐊𝐇𝐓𝐄. 🥺
+
+𝐀𝐌𝐀𝐑 𝐄𝐊𝐓𝐀𝐈 𝐀𝐁𝐃𝐀𝐑, 𝐀𝐌𝐀𝐊𝐄 𝐊𝐎𝐊𝐇𝐎𝐍𝐎 𝐂𝐇𝐄𝐑𝐄 𝐉𝐄𝐎 𝐍𝐀. 𝐀𝐌𝐀𝐃𝐄𝐑 𝐁𝐇𝐀𝐋𝐎𝐁𝐀𝐒𝐇𝐀𝐓𝐀 𝐉𝐄𝐍𝐎 𝐒𝐎𝐁𝐒𝐇𝐎𝐌𝐎𝐘 𝐄𝐌𝐍𝐈 𝐓𝐇𝐀𝐊𝐄. ❤️‍🩹
+
+𝐉𝐀𝐍𝐈 𝐍𝐀 𝐀𝐌𝐈 𝐊𝐎𝐓𝐎𝐓𝐓𝐀 𝐍𝐈𝐊𝐇𝐔𝐓 𝐇𝐎𝐓𝐄 𝐏𝐀𝐑𝐁𝐎, 𝐊𝐈𝐍𝐓𝐔 𝐀𝐌𝐀𝐑 𝐁𝐇𝐀𝐋𝐎𝐁𝐀𝐒𝐇𝐀𝐘 𝐊𝐎𝐊𝐇𝐎𝐍𝐎 𝐊𝐎𝐌𝐓𝐈 𝐓𝐇𝐀𝐊𝐁𝐄 𝐍𝐀. 🥹❤️
+
+𝐘𝐎𝐔 𝐀𝐑𝐄 𝐌𝐘 𝐅𝐎𝐑𝐄𝐕𝐄𝐑 𝐅𝐀𝐕𝐎𝐔𝐑𝐈𝐓𝐄 𝐏𝐄𝐑𝐒𝐎𝐍. 🥺
+
+𝐀𝐑 𝐄𝐊𝐓𝐀 𝐊𝐎𝐓𝐇𝐀 𝐒𝐇𝐎𝐍𝐎 𝐁𝐎𝐖, 𝐀𝐌𝐈 𝐀𝐌𝐀𝐑 𝐄𝐈 𝐁𝐇𝐀𝐋𝐎𝐁𝐀𝐒𝐇𝐀𝐑 𝐕𝐀𝐆 𝐊𝐀𝐔𝐊𝐄 𝐃𝐈𝐓𝐄 𝐏𝐀𝐑𝐁𝐎 𝐍𝐀, 𝐊𝐀𝐑𝐎𝐍 𝐓𝐎𝐌𝐀𝐑 𝐉𝐎𝐍𝐍𝐎 𝐉𝐀 𝐀𝐌𝐀𝐑 𝐌𝐎𝐍𝐄 𝐀𝐂𝐇𝐄 𝐓𝐀 𝐒𝐇𝐔𝐃𝐇𝐔 𝐓𝐎𝐌𝐀𝐑𝐈 𝐉𝐎𝐍𝐍𝐎. 🥺❤️‍🩹
+
+𝐏𝐋𝐄𝐀𝐒𝐄 𝐒𝐎𝐍𝐀 𝐁𝐎𝐖, 𝐀𝐌𝐀𝐊𝐄 𝐊𝐎𝐊𝐇𝐎𝐍𝐎 𝐂𝐇𝐄𝐑𝐄 𝐉𝐄𝐎 𝐍𝐀. 𝐀𝐌𝐈 𝐓𝐎𝐌𝐀𝐊𝐄 𝐍𝐈𝐘𝐄 𝐀𝐌𝐀𝐑 𝐒𝐀𝐑𝐀𝐓𝐀 𝐉𝐈𝐁𝐎𝐍𝐄𝐑 𝐒𝐇𝐎𝐁 𝐒𝐔𝐊𝐇 𝐃𝐔𝐊𝐊𝐇𝐎 𝐏𝐀𝐑 𝐊𝐎𝐑𝐓𝐄 𝐂𝐇𝐀𝐈. 𝐓𝐎𝐌𝐀𝐊𝐄 𝐇𝐀𝐑𝐈𝐘𝐄 𝐍𝐀, 𝐓𝐎𝐌𝐀𝐊𝐄 𝐍𝐈𝐘𝐄𝐈 𝐀𝐌𝐀𝐑 𝐒𝐎𝐁 𝐒𝐇𝐎𝐏𝐍𝐎. 🥹❤️‍🩹
+
+𝐎𝐍𝐄𝐊 𝐁𝐇𝐀𝐋𝐎𝐁𝐀𝐒𝐇𝐈 𝐓𝐎𝐌𝐀𝐘, 𝐒𝐎𝐍𝐀 𝐁𝐎𝐖! 🥺💗
+
+𝐎𝐍𝐄𝐊 𝐎𝐍𝐄𝐊 𝐁𝐇𝐀𝐋𝐎𝐁𝐀𝐒𝐇𝐈 𝐆𝐎𝐎𝐎𝐎 𝐓𝐎𝐌𝐀𝐘, 🥺❤️‍🩹
+
+𝐋𝐎𝐕𝐄 𝐘𝐎𝐔 𝐒𝐎 𝐌𝐔𝐂𝐇, 𝐌𝐘 𝐖𝐈𝐅𝐄! ❤️‍🩹
+
+𝐎𝐍𝐂𝐄 𝐀𝐆𝐀𝐈𝐍, 𝐇𝐀𝐏𝐏𝐘 𝐁𝐈𝐑𝐓𝐇𝐃𝐀𝐘 𝐌𝐘 𝐐𝐔𝐄𝐄𝐍 𝐌𝐘 𝐖𝐈𝐅𝐄! 🥹💗
+
+    <div class="signature">
+        Forever with love ❤️‍🩹<br>
+        — Maruf 🥹
+    </div>
+
+    </div>
+</div>
+
+<footer>
+    Made with endless love for Kotha 💗<br>
+    🎂 6 December 🎂
+</footer>
+
+<script>
+function openMessage() {
+    document.getElementById("message").classList.add("show");
+    document.querySelector("button").style.display = "none";
+    for(let i = 0; i < 35; i++) {
+        setTimeout(createHeart, i * 100);
+    }
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = ["❤️","💗","💖","💕","🥹","❤️‍🩹"][Math.floor(Math.random()*6)];
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (4 + Math.random()*5) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 9000);
+}
+
+function createBalloon() {
+    const balloon = document.createElement("div");
+    balloon.className = "balloon";
+    balloon.innerHTML = ["🎈","💗","🎈"][Math.floor(Math.random()*3)];
+    balloon.style.left = Math.random()*100 + "vw";
+    balloon.style.animationDuration = (10 + Math.random()*8) + "s";
+    document.body.appendChild(balloon);
+    setTimeout(() => balloon.remove(), 18000);
+}
+
+setInterval(createHeart, 650);
+setInterval(createBalloon, 2500);
+</script>
+
+</body>
+</html>
